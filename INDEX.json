@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e247-representation-escape-2026-12-01",
+  "seal": "OMEGA-000001527",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T11:27:12Z",
+  "sealed_merkle_root": "f0a7e1fc0cdabd0372decd615d603b76586aa86219d676277f7ee4a8d01a8c7d",
+  "root_matches": true,
+  "study_verdict": "REPRESENTATION_ESCAPE_SUPPORTED"
+ }
+]

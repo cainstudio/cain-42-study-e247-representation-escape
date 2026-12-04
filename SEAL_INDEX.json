@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e247-representation-escape-2026-12-01": {
+   "seal_label": "OMEGA-000001527",
+   "seal_number": 1527,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "f0a7e1fc0cdabd0372decd615d603b76586aa86219d676277f7ee4a8d01a8c7d",
+   "verifier": "verify_e247_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_14c0fd0d9fe74bcbb1069774",
+   "sealed_at": "2026-12-01T11:27:12Z",
+   "bundle": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/"
+  }
+ }
+}
